@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Portfólio - Tiago</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Menu de navegação principal -->
+<header>
+  <button id="menuToggle" class="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <nav id="menu">
+    <a href="#sobre">Sobre</a>
+    <a href="#formacao">Formação</a>
+    <a href="#portfolio">Portfólio</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<!-- Seção sobre -->
+<section id="sobre">
+  <h1>Sobre Mim</h1>
+
+  <p>
+    Sou arquiteto de software com atuação focada em soluções para a área de vendas, 
+    especialmente em sistemas de checkout. Tenho experiência na definição de arquiteturas 
+    escaláveis, integração entre múltiplos serviços e construção de aplicações robustas 
+    voltadas para alta disponibilidade e desempenho.
+  </p>
+
+  <p>
+    Atuo diretamente na tomada de decisões técnicas, organização de projetos e definição 
+    de padrões de desenvolvimento, contribuindo para a evolução do time e melhoria contínua 
+    dos processos. Tenho experiência com o ecossistema .NET (C#), desenvolvimento mobile 
+    Android e integração com APIs, além de trabalhar com tecnologias como Firebase e 
+    SignalR para comunicação em tempo real.
+  </p>
+
+  <p>
+    Possuo forte interesse em arquitetura de sistemas distribuídos, mensageria, 
+    observabilidade e boas práticas de engenharia de software. Também busco constantemente 
+    evoluir em temas como containerização e orquestração, com foco em aplicações modernas 
+    e escaláveis.
+  </p>
+
+  <p>
+    Além da parte técnica, valorizo a comunicação eficiente e o trabalho em equipe, e estou 
+    em constante desenvolvimento do inglês com foco no uso profissional, especialmente 
+    para participação em reuniões e colaboração em ambientes técnicos.
+  </p>
+
+  <p>
+    Sou movido por desafios e pela construção de soluções que gerem impacto real no negócio, 
+    sempre buscando aliar qualidade técnica com entrega de valor.
+  </p>
+
+  <!-- Botão para alternar tema -->
+  <button onclick="alterarTema()">Alternar Tema</button>
+</section>
+
+<!-- Seção formação -->
+<section id="formacao">
+  <h1>Formação</h1>
+
+  <p>
+    Atualmente estou em formação na área de Análise e Desenvolvimento de Sistemas, 
+    consolidando conhecimentos fundamentais em programação, estrutura de dados, 
+    banco de dados e desenvolvimento web.
+  </p>
+
+  <p>
+    Iniciei minha carreira na área de tecnologia por meio do programa Entra21, onde 
+    concluí uma formação com aproximadamente 500 horas focadas em programação, o que 
+    serviu como base para o meu desenvolvimento profissional.
+  </p>
+
+  <p>
+    Ao longo da minha trajetória, venho complementando minha formação com diversos cursos 
+    na plataforma Udemy, além de estudos contínuos de forma autodidata, sempre buscando 
+    me atualizar com as melhores práticas e tecnologias do mercado.
+  </p>
+
+  <p>
+    Possuo uma carreira sólida de quase 9 anos na Havan, onde evoluí tecnicamente e adquiri 
+    ampla experiência prática no desenvolvimento de software, com foco em soluções para o 
+    negócio e sistemas de alta relevância.
+  </p>
+
+  <p>
+    Meu aprendizado é fortemente orientado pela prática e pela resolução de problemas reais, 
+    o que contribui diretamente para minha atuação atual como arquiteto de software.
+  </p>
+</section>
+
+<!-- Seção portfólio com projetos -->
+<section id="portfolio">
+  <h1>Portfólio</h1>
+
+  <ul>
+    <li>
+      <strong>Sistema de Checkout</strong><br>
+      Atuação na arquitetura e desenvolvimento de soluções para vendas, com foco em desempenho e integração entre serviços.
+    </li>
+<br><br>
+    <li>
+      <strong>Integrações com APIs</strong><br>
+      Desenvolvimento de integrações com múltiplos serviços externos, garantindo comunicação eficiente e segura entre sistemas.
+    </li>
+<br><br>
+    <li>
+      <strong>Aplicação Mobile Android</strong><br>
+      Desenvolvimento de aplicações mobile com foco em soluções de pagamento e integração com serviços externos.
+    </li>
+<br><br>
+   <li>
+
+  <strong>Carteira Digital</strong><br>
+  Projeto desenvolvido como parte de um processo seletivo, com o objetivo de simular 
+  uma carteira digital para gerenciamento de informações e operações financeiras.
+
+  <br>
+
+  A aplicação foi construída com foco em organização de código, boas práticas de 
+  desenvolvimento e separação de responsabilidades, demonstrando domínio na criação 
+  de aplicações estruturadas e de fácil manutenção.
+
+  <br>
+
+  Durante o desenvolvimento, foram aplicados conceitos como manipulação de dados, 
+  validação de informações e estruturação de fluxos de aplicação, simulando cenários 
+  reais do mercado financeiro.
+
+  <br>
+
+  <a href="https://github.com/tiagopsd/CarteiraDigital" target="_blank">
+    Ver projeto no GitHub
+  </a>
+</li>
+  </ul>
+</section>
+
+<!-- Seção contato com formulário -->
+<section id="contato">
+  <h1>Contato</h1>
+  <form onsubmit="return validarForm()">
+    <input type="text" id="nome" placeholder="Nome">
+    <input type="email" id="email" placeholder="Email">
+    <textarea id="mensagem" placeholder="Mensagem"></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

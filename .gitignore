@@ -1,0 +1,4 @@
+pdf_content.txt
+.DS_Store
+node_modules/
+*.log
